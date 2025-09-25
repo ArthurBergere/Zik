@@ -1,0 +1,39 @@
+@import "tailwindcss";
+input[type="button"],
+        input[type="submit"],
+        input[type="reset"],
+        input[type="checkbox"],
+        input[type="radio"],
+        input[type="file"],
+        button,
+        select {
+            cursor: pointer;
+        }
+
+
+        @keyframes float-up {
+  0% {
+    opacity: 0;
+    transform: translateY(100vh) scale(0.5);
+  }
+  25% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10vh) scale(1.2);
+  }
+}
+
+.floating-note {
+  position: absolute;
+  bottom: 0;
+  display: block;
+  color: rgba(255, 255, 255, 0.15); 
+  animation: float-up linear infinite;
+  user-select: none; 
+  pointer-events: none; 
+}
