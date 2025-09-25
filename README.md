@@ -1,83 +1,55 @@
-# Solfège & Piano Interactive Learning
+# Zik 🎶
+
+**Accédez à l'application :** [https://zik-delta.vercel.app](https://zik-delta.vercel.app)
 
 ## Description
 
-Cette application web permet d'apprendre le solfège et le piano de manière interactive. Elle est construite avec **React** et une architecture modulaire, facilitant l'ajout de nouvelles fonctionnalités.
+**Zik** est une application web conçue pour l'apprentissage interactif du solfège et du piano. Construite avec **React** et une architecture modulaire, elle facilite l'ajout de nouvelles fonctionnalités pour enrichir l'expérience d'apprentissage.
 
-Actuellement, le focus est sur la **reconnaissance des notes sur la portée** en clé de sol. Les notes de l'octave supérieure sont affichées avec une barre diagonale, simulant la notation classique.
+L'application propose deux modes principaux : un pour la **reconnaissance des notes sur une portée** en clé de sol et un autre pour s'exercer sur un **clavier de piano interactif**.
+
+
 
 ## Fonctionnalités
 
-- Choix du mode : **Solfège** ou **Piano** (piano à venir)
-- Affichage de notes aléatoires sur une portée en clé de sol
-- Réponse parmi les syllabes de solfège françaises (`do`, `ré`, `mi`, ...)
-- Feedback immédiat pour les réponses correctes ou incorrectes
-- Score et suivi du nombre de tours
-- Mode Debug : affiche un quadrillage et les coordonnées `y` des notes pour faciliter le positionnement
-
-## Installation
-
-1. Cloner le projet :
-
-```bash
-git clone <repository-url>
-cd solfege-piano
-```
-
-2. Installer les dépendances :
-
-```bash
-npm install
-```
-
-3. Démarrer le serveur de développement :
-
-```bash
-npm run dev
-```
-
-4. Ouvrir l'application dans votre navigateur :
-
-```text
-http://localhost:5173
-```
-
-## Architecture
-
-```
-src/
-├─ main.jsx         # Point d'entrée React
-├─ App.jsx          # Composant principal
-├─ styles/index.css # Styles globaux
-├─ components/
-│  ├─ ModeSelect.jsx # Sélecteur de mode
-│  ├─ Staff.jsx      # Composant de la portée
-│  ├─ NoteSVG.jsx    # Affichage des notes
-│  └─ SolfegeGame/
-│      ├─ index.jsx  # Composant principal du jeu
-│      └─ data.js    # Données des notes
-```
+- **Choix du mode** : Entraînez-vous avec le mode **Solfège** ou le mode **Piano**.
+- **Affichage aléatoire** : Des notes sont générées de manière aléatoire sur une portée en clé de sol.
+- **Réponses interactives** :
+    - En mode Solfège, choisissez parmi les syllabes (`do`, `ré`, `mi`, ...).
+    - En mode Piano, jouez la note sur un clavier virtuel.
+- **Feedback instantané** : L'application vous indique immédiatement si votre réponse est correcte ou incorrecte.
+- **Suivi des performances** : Un score et un compteur de tours vous permettent de suivre votre progression.
+- **Mode Debug** : Affiche un quadrillage et les coordonnées `y` des notes pour faciliter le positionnement et le développement.
 
 ## Utilisation
 
-- Cliquez sur **Solfège** pour commencer le jeu de reconnaissance des notes.
-- Cliquez sur la note correspondant à celle affichée sur la portée.
-- Activez le mode **Debug** pour voir les coordonnées et un quadrillage afin de corriger le positionnement des notes.
-- Utilisez les boutons `Passer` et `Réinitialiser score` pour contrôler la partie.
+1.  Ouvrez l'application via le lien : [https://zik-delta.vercel.app](https://zik-delta.vercel.app).
+2.  Cliquez sur **Solfège** pour commencer le jeu de reconnaissance des notes sur la portée.
+3.  Cliquez sur **Piano** pour vous exercer à identifier les notes sur un clavier.
+4.  Activez le mode **Debug** si vous souhaitez voir les coordonnées et le quadrillage.
+5.  Utilisez les boutons `Passer` et `Réinitialiser score` pour contrôler la partie.
 
-## Contribuer
+## Installation (pour les développeurs)
 
-Le projet est modulaire et prêt à être étendu :
+1.  Clonez le projet :
+    ```bash
+    git clone <repository-url>
+    cd zik
+    ```
 
-- Ajouter la lecture audio (WebAudio/MIDI) pour les notes
-- Ajouter le mode piano avec clavier interactif
-- Ajouter altérations (#/b) et exercices de dictée musicale
-- Ajouter clé de fa ou autres clés
+2.  Installez les dépendances :
+    ```bash
+    npm install
+    ```
 
-## Licence
+3.  Démarrez le serveur de développement :
+    ```bash
+    npm run dev
+    ```
 
-MIT License
+4.  Ouvrez l'application dans votre navigateur :
+    ```text
+    http://localhost:5173
+    ```
 
----
-
-Ceci est un projet prototype destiné à l'apprentissage interactif du solfège et du piano.
+## Architecture
